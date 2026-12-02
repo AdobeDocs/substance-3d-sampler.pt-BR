@@ -2,9 +2,9 @@
 description: Revise as notas de versão do Substance 3D Sampler versão 6.1 para saber mais sobre novos recursos, melhorias e aprimoramentos de fluxo de trabalho.
 title: Versão 6.1
 hold: true
-source-git-commit: 99bb504f8dd5c485bf0d208a85cc3825d186c55f
+source-git-commit: c2edde227b7c2220f21c20e865f5d8291c3b7a62
 workflow-type: tm+mt
-source-wordcount: '1167'
+source-wordcount: '1406'
 ht-degree: 0%
 ---
 
@@ -40,9 +40,12 @@ Mais informações [*aqui*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 
 ## Adicionado
 
+* &lbrack;Visualização 3D&rbrack; Atualizar malhas internas com versões subdivididas
 * &lbrack;Aplicativo&rbrack; Nova maneira de relatar avisos de requisitos mínimos de hardware
 * &lbrack;Captis&rbrack; Adicionar uma opção para escolher entre 4 e 8 ângulos de polarização
+* &lbrack;Captis&rbrack; Detectar dispositivos Captis desconectados
 * &lbrack;Captis&rbrack; Ação rápida Nova legenda
+* &lbrack;Content&brack; Atualizar o ativo inicial de bordado e os ativos de malha
 * &lbrack;Export&rbrack; Relatar falhas de exportação corretamente ao usuário
 * &lbrack;Export&rbrack; Atualizar predefinição de exportação do Unreal Engine 4 (renomeado para Unreal Engine 5)
 * &lbrack;Desempenho&rbrack; A criação de ativos a partir do arquivo agora é assíncrona
@@ -58,19 +61,27 @@ Mais informações [*aqui*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 ## Fixa
 
 * &lbrack;Visualização 3D; Corrigir Deslocamento UV e rotação imediatos, remover escala normal para OpenPBR
+* &lbrack;Visualização 3D&rbrack; Corrigir a renderização do visor da Hidra no Linux
 * &lbrack;Visualização 3D&rbrack; Evitar falhas assegurando que nenhuma edição de estágio ocorra enquanto o visor for excluído
 * &lbrack;Visualização 3D&rbrack; Remover corretamente as informações do deslocamento (height) ao alterar o ativo exibido
 * &lbrack;Visualização 3D&rbrack; Atualizar documento corretamente ao excluir a malha
+* &lbrack;Analytics&rbrack; Evitar falhas quando o SDK do Analytics falhar ao ser inicializado
 * &lbrack;Aplicativo&rbrack; Garante que a superfície permaneça ativa ao computar informações de depuração de filtro dinâmico
 * &lbrack;Aplicativo&rbrack; Corrigir falha ao sair na Cena
 * &lbrack;Aplicativo&rbrack; Corrigir falha potencial ao excluir um ativo enquanto o serviço de banco de dados de ativos está sendo desligado
-* &lbrack;Aplicativo&rbrack; Tornar o thread de informações de depuração do cache seguro para evitar uma falha
+* &lbrack;Aplicativo&rbrack; Corrigir tempo de vida do produtor e do recurso de desligamento do Eclair
+* &lbrack;Aplicativo&rbrack; Endurecer caminhos do Qt e de desligamento do aplicativo
+* &lbrack;Application&brack; Melhorar a detecção abaixo das especificações mínimas com margens de segurança de RAM e VRAM
+* &lbrack;Aplicativo&rbrack; Mantém o renderizador em lote ativo enquanto as solicitações de cache pendentes são concluídas
+* &lbrack;Aplicativo&rbrack; Evitar falhas causadas pelo acesso simultâneo ao Substance framework
 * &lbrack;Aplicativo&rbrack; Evitar falhas por nó de teste não é nulo antes de acessá-lo
 * &lbrack;Aplicativo&rbrack; Evitar falhas causadas pelo acesso ao primeiro elemento de um vetor vazio
 * &lbrack;Aplicativo&rbrack; Evitar falhas em invalidateVisibleIfs
 * &lbrack;Aplicativo&rbrack; Evita falhas ao criar ativos enquanto o serviço de banco de dados é desligado
 * &lbrack;Aplicativo&rbrack; Impedir a condição de corrida ao sair
+* &lbrack;Aplicativo&rbrack; Tornar o thread de informações de depuração do cache seguro para evitar uma falha
 * &lbrack;Assets&rbrack; Garanta que os recursos estejam adequadamente protegidos atrás do bloqueio correto
+* &lbrack;Ativos&rbrack; Atualizar modelos de coleção de árvore no thread principal
 * &lbrack;Captis&rbrack; Erro com valor de intensidade no modo manual
 * &lbrack;Captis&rbrack; Impede que o usuário selecione uma zona maior do que o backend permite
 * &lbrack;Configurações do canal&rbrack; Ocorrência dupla de SpecularColor no ASM
@@ -96,9 +107,14 @@ Mais informações [*aqui*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 * &lbrack;Camadas&rbrack; Falha ao nivelar um Carimbo de Clonar sobre algo
 * &lbrack;Camadas&rbrack; Inserir um gerador diretamente na pilha agora define corretamente ajustes e o nome do nó
 * &lbrack;Camadas&rbrack; Inserir um gerador com Preenchimento exibe corretamente a textura no seletor
+* &lbrack;Camadas&rbrack; Evitar falhas ao alterar o destino de um preenchimento enquanto desenha
+* &lbrack;Camadas&rbrack; Atualiza o painel de propriedades ao alternar materiais em um projeto
 * &lbrack;Localização&rbrack; Corrigir conformidade de codificação chinesa para GB18030
+* &lbrack;Tamanho físico&rbrack; Desabilitar escala física quando o tamanho físico estiver desabilitado
+* &lbrack;Tamanho físico&rbrack; Mantém o tamanho físico e o tamanho de entrada editáveis durante o preenchimento
 * &lbrack;Projeto&rbrack; Falha ao salvar após pintar em um Clonar Stamp
 * &lbrack;Project&rbrack; Certifique-se de que os nomes das sessões e dos projetos estejam realmente salvos
+* &lbrack;Projeto&rbrack; Mantém o projeto marcado como modificado quando ocorrerem edições durante um salvamento
 * &lbrack;Projeto&rbrack; Evitar falhas ao salvar uma árvore
 * &lbrack;Projeto&rbrack; A restauração de um projeto corrompido a partir do banco de dados está novamente
 * &lbrack;Ações rápidas&rbrack; Exibe o pop-up de seleção de imagem quando não há nenhuma imagem na pilha
@@ -109,10 +125,13 @@ Mais informações [*aqui*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 * &lbrack;Renderização&rbrack; Corrigir combineNormalAndHeight para materiais ASM
 * &lbrack;Renderização&rbrack; Corrigir usos de texturas exibíveis com Vulkan
 * &lbrack;Renderização&rbrack; Marcar árvore como suja quando a saída de uso único for alterada
+* &lbrack;Renderização&rbrack; Preservar valores de material e configurações de renderização ao alternar malhas
 * &lbrack;Renderização&rbrack; Usar a estrutura de referência correta para calcular os nós de árvore a serem computados
+* &lbrack;Scripting&brack; Aplicar o parâmetro de divisão em blocos gráficos de textura em render_scene
 * &lbrack;Scripting&brack; Não parar se algo der errado durante uma exportação
 * &lbrack;Scripting&brack; Ensure import_images() retorna a camada importada
 * &lbrack;Scripting&brack; A configuração de um ajuste de imagem para uma referência de ativo de imagem falha
+* &lbrack;Scripting&brack; mostra erros de script Python no painel Logs
 * &brack;Scripting&brack; get_filters() não retorna filtros dinâmicos
 * &lbrack;Miniatura&rbrack; Corrigir possíveis falhas ao gerar a miniatura
 * &lbrack;Miniatura&rbrack; Recria o gerador de miniaturas quando o layout mudar
@@ -123,7 +142,9 @@ Mais informações [*aqui*](https://www.adobe.com/go/substance-3d-sampler-6.1-lo
 * &lbrack;UI&rbrack; Corrigir margens pop-up de exportação
 * &lbrack;UI&rbrack; Corrigir tamanho do título da seção
 * &lbrack;UI&rbrack; Corrigir erro de digitação em uma string
+* &lbrack;UI&rbrack; Corrigir painéis em movimento para telas secundárias à esquerda
 * A janela do arquivo do &lbrack;UI&rbrack; Linux agora usa o plug-in GTK
+* &lbrack;UI&rbrack; Impedir que cliques passem pelo acessador rápido
 * &lbrack;UI&rbrack; Evitar falha ao exibir um emoji
 * &lbrack;UI&rbrack; Renomear arquivos .ssa como &#39;arquivo Adobe Substance 3D Sampler&#39; (sem versão ou Beta)
 * &lbrack;UI&rbrack; Restaurar desaceleração cintilável ao usar o mouse
