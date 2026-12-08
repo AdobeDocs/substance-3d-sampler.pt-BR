@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/br/substance-3d-sampler/features-and-workflows/generative-workflows.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-sampler/features-and-workflows/generative-workflows.html"
+breadcrumb-title: ""
 description: Saiba como usar fluxos de trabalho generativos no Substance 3D Sampler, incluindo recursos de texto para textura, texto para padrão e imagem para textura.
 helpx_creative_field: ""
 helpx_description: Substance 3D Sampler
@@ -8,15 +8,14 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Fluxos de trabalho generativos
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 55277f7a92e97bf530dd2a2edf4e16c88bb57793
+user-guide-description: ""
+user-guide-title: ""
+hold: true
+source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
 workflow-type: tm+mt
 source-wordcount: '595'
 ht-degree: 0%
-
 ---
-
 
 # Fluxos de trabalho gerados
 
@@ -24,7 +23,7 @@ O Substance 3D Sampler ajuda você a iterar rapidamente e experimentar novas ide
 
 ![](../assets/genai-banner.png)
 
-## Texto para textura
+## Texto para Textura
 
 O recurso Texto para Textura permite que você experimente rapidamente as ideias que possui para gerar texturas a partir de um prompt de texto.
 

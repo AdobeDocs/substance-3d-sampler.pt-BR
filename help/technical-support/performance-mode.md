@@ -1,8 +1,8 @@
 ---
 description: Revise as notas de versão do Substance 3D Sampler versão 6.1 para saber mais sobre novos recursos, melhorias e aprimoramentos de fluxo de trabalho.
 title: Versão 6.1
-hold: true
-source-git-commit: 038e30bc03e8fc8f3165cb5c84680495d8af718f
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '318'
 ht-degree: 1%

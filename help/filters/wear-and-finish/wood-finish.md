@@ -1,8 +1,8 @@
 ---
 description: Use o filtro Acabamento de madeira no Substance 3D Sampler para aplicar vários acabamentos e texturas de superfície de madeira aos seus materiais.
 title: Acabamento de madeira
-hold: true
-source-git-commit: f281c7ec254de74381b2565f835cc32e4de643d2
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '368'
 ht-degree: 0%

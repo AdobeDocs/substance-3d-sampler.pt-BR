@@ -1,8 +1,8 @@
 ---
 title: Modo de especificação baixa
 description: Saiba mais sobre o modo de baixa especificação, que o Sampler habilita quando o hardware não atende aos requisitos mínimos de sistema.
-hold: true
-source-git-commit: 59761aab02bff266047813f1714e3f53ddcb805c
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '222'
 ht-degree: 0%
@@ -28,7 +28,7 @@ Além disso, o modo de baixa especificação impede exportações acima de 2048 
 
 ![](../assets/low-spec-mode-export-message.png)
 
-*Esta mensagem aparece na **janela de exportação**&#x200B;enquanto está no **modo de especificação baixa**&#x200B;para fornecer informações adicionais.*
+*Esta mensagem aparece na **janela de exportação**enquanto está no **modo de especificação baixa**para fornecer informações adicionais.*
 
 ## Como posso saber se o modo Especificações baixas está ativado?
 
