@@ -1,16 +1,14 @@
 ---
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Saiba como usar o Material de base no Sampler, um ótimo ponto de partida para a edição eficiente de materiais.
-title: Usar como bitmap
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 0f989901713dd30f8f936de2445caf5dc70a9225
+title: Material de base
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
 workflow-type: tm+mt
-source-wordcount: '574'
+source-wordcount: '573'
 ht-degree: 4%
-
 ---
-
 
 # Material de base
 
@@ -70,7 +68,7 @@ Para cada parâmetro exposto, o Material de base fornece duas maneiras de trabal
 ### Valores uniformes (padrão)
 
 Por padrão, os parâmetros usam valores uniformes (controles deslizantes ou seletores de cores).
-Isso permite definir rapidamente a aparência geral do material sem nenhuma entrada de textura.
+Isso permite que você defina rapidamente a aparência geral do material sem nenhuma entrada de textura.
 
 Valores uniformes são ideais para:
 
@@ -80,10 +78,10 @@ Valores uniformes são ideais para:
 
 ### Mapas personalizados
 
-Se você já tiver mapas de textura, poderá **substituir qualquer valor uniforme** habilitando sua **entrada de mapa personalizado**.
+Se você já tem mapas de textura, é possível **substituir qualquer valor uniforme** habilitando sua **entrada de mapa personalizada**.
 
 * Alternar a opção de mapa personalizado para o parâmetro
-* Conectar a textura existente
+* Conectar sua textura existente
 * O mapa substitui completamente o valor uniforme
 
 ## Predefinições

@@ -1,8 +1,7 @@
 ---
 description: Saiba como usar o modo Desempenho no Substance 3D Sampler para melhorar o desempenho ou até mesmo executar o Sampler em computadores abaixo dos requisitos mínimos de sistema.
 title: Modo de desempenho
-hold: true
-source-git-commit: ce1229a1dfc9f6c8871c524b54a0641bdde19ee7
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '326'
 ht-degree: 1%
