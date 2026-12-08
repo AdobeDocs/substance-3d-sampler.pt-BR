@@ -3,10 +3,10 @@ user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
 flush-attempt: please work?
-source-git-commit: ed33c51f309bd924c182a5cb6b420b03c0f60f91
+source-git-commit: 35da2f5756b0bb2ec01fb744ec328a15e12f19e1
 workflow-type: tm+mt
-source-wordcount: '623'
-ht-degree: 16%
+source-wordcount: '634'
+ht-degree: 15%
 ---
 
 # Substance 3D Sampler {#using}
@@ -114,7 +114,7 @@ ht-degree: 16%
     + [Geração de canais](/help/filters/tools/channels-generation.md)
     + [Comutador de canal](/help/filters/tools/channel-switch.md)
     + [Carimbo de Clonar](/help/filters/tools/clone-stamp.md)
-    + {hide-from-toc}[Preenchimento sensível ao conteúdo](/help/filters/tools/content-aware-fill.md)
+    + [Preenchimento sensível ao conteúdo](/help/filters/tools/content-aware-fill.md)
     + [Ferramenta Corte demarcado](/help/filters/tools/crop-tool.md)
     + [Delícia - Com IA](/help/filters/tools/delight-ai-powered.md)
     + [Height para AO](/help/filters/tools/height-to-ao.md)
@@ -128,7 +128,7 @@ ht-degree: 16%
     + [Perspectiva Transformo](/help/filters/tools/perspective-correction.md)
     + [Revestimento](/help/filters/tools/tiling.md)
     + [Transformação](/help/filters/tools/transform.md)
-    + {hide-from-toc}[Distorção de Tinta](/help/filters/tools/paint-warp.md)
+    + [Distorção de tinta](/help/filters/tools/paint-warp.md)
     + [Distorcer](/help/filters/tools/warp.md)
     + [Distorcer Transformo](/help/filters/tools/warp-transform.md)
     + [Aumentar](/help/filters/tools/upscale.md)
